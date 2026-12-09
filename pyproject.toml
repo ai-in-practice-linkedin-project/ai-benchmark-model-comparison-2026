@@ -28,6 +28,8 @@ packages = ["src/ai_benchmark_model_comparison_2026"]
 line-length = 100
 target-version = "py311"
 src = ["src", "tests"]
+# Imported originals are kept unchanged and are not project code.
+extend-exclude = ["sources"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM"]
